@@ -1,0 +1,89 @@
+network,station,name,lon,lat,inches
+volunteer,IL-CK-106,Hoffman Estates 4.6 W,-88.2334,42.0597,0.42
+volunteer,IL-CK-12,Bridgeview 1.3 NNW,-87.8173,41.755,4.24
+volunteer,IL-CK-121,Palatine 1.3 E,-88.0178,42.1139,0.71
+volunteer,IL-CK-131,Schaumburg 2.0 E,-88.044,42.0303,1.41
+volunteer,IL-CK-14,Chicago 5.5 ESE,-87.5903,41.8008,3.05
+volunteer,IL-CK-148,Oak Lawn 1.9 SE,-87.729,41.6936,1.94
+volunteer,IL-CK-149,Oak Lawn 0.5 SSW,-87.7539,41.7084,2.79
+volunteer,IL-CK-152,Chicago Ridge 0.2 WSW,-87.782,41.7018,2.54
+volunteer,IL-CK-163,Arlington Heights 1.2 SW,-87.9971,42.0819,1.47
+volunteer,IL-CK-211,Oak Lawn 1.6 WNW,-87.7777,41.7269,2.79
+volunteer,IL-CK-214,Rogers Park 1.5 SW,-87.6918,41.9957,2.91
+volunteer,IL-CK-232,Rogers Park 0.6 ESE,-87.6697,42.0043,2.43
+volunteer,IL-CK-253,Midlothian 0.1 SSE,-87.7234,41.625,1.47
+volunteer,IL-CK-260,Midlothian 1.2 SE,-87.7097,41.613,1.67
+volunteer,IL-CK-278,Hoffman Estates 1.6 SE,-88.1162,42.0481,0.97
+volunteer,IL-CK-285,Harwood Heights 0.4 NNE,-87.8033,41.9715,3.19
+volunteer,IL-CK-294,Palatine 1.4 NNE,-88.028,42.1299,0.87
+volunteer,IL-CK-317,Hoffman Estates 0.6 ESE,-88.1293,42.06,0.23
+volunteer,IL-CK-32,Chicago 6.4 NNE,-87.6562,41.9266,4.57
+volunteer,IL-CK-321,Evanston 0.9 S,-87.6978,42.033,2.76
+volunteer,IL-CK-323,Chicago 6.8 NW,-87.7042,41.9625,3.92
+volunteer,IL-CK-326,Morton Grove 1.2 WNW,-87.8097,42.0511,2.64
+volunteer,IL-CK-331,Northfield 0.3 S,-87.7789,42.0957,1.73
+volunteer,IL-CK-332,Arlington Heights 1.7 SSW,-87.9955,42.0724,2.34
+volunteer,IL-CK-342,Merrionette Park 1.7 NE,-87.6739,41.6958,1.62
+volunteer,IL-CK-345,Franklin Park 0.5 SSE,-87.874,41.9295,1.68
+volunteer,IL-CK-346,Palatine 1.2 NW,-88.0578,42.1262,1.08
+volunteer,IL-CK-347,Streamwood 1.1 WSW,-88.1923,42.0129,0.52
+volunteer,IL-CK-358,Burr Ridge 1.0 ENE,-87.904,41.7585,4.16
+volunteer,IL-CK-359,Chicago 5.5 NNW,-87.6815,41.9502,5.23
+volunteer,IL-CK-364,Evergreen Park 0.4 WNW,-87.7083,41.7233,2.12
+volunteer,IL-CK-367,Mount Prospect 0.2 NNE,-87.9358,42.0675,1.87
+volunteer,IL-CK-371,Evanston 1.2 S,-87.6926,42.0291,3.67
+volunteer,IL-CK-374,Glenview 1.3 WNW,-87.8373,42.0874,2.59
+volunteer,IL-CK-382,Niles 0.7 NE,-87.799,42.0332,2.75
+volunteer,IL-CK-384,Chicago 3.6 NNW,-87.6566,41.9302,5.61
+volunteer,IL-CK-391,Palatine 1.8 NNW,-88.0591,42.1353,0.47
+volunteer,IL-CK-394,Burr Ridge 0.5 SE,-87.9147,41.7451,4.93
+volunteer,IL-CK-50,Palos Park 1.3 SW,-87.8631,41.6528,2.79
+volunteer,IL-CK-53,Glencoe 0.1 NW,-87.7654,42.1356,1.85
+volunteer,IL-CK-63,Elk Grove Village 0.6 ESE,-87.9813,42.0039,2.21
+volunteer,IL-CK-74,Oak Park 1.3 NNE,-87.7819,41.9062,6.02
+volunteer,IL-CK-75,Elk Grove Village 2.2 WSW,-88.0527,41.9953,1.47
+volunteer,IL-CK-94,Lincolnwood 1.8 E,-87.6985,42.0019,3.96
+volunteer,IL-DP-100,Bartlett 1.1 SE,-88.1873,41.9692,0.38
+volunteer,IL-DP-101,Aurora 3.8 SE,-88.2376,41.7304,0.41
+volunteer,IL-DP-102,Bolingbrook 2.7 NE,-88.0448,41.7302,2.0
+volunteer,IL-DP-109,Elmhurst 0.8 ESE,-87.9296,41.8929,1.72
+volunteer,IL-DP-117,Elmhurst 2.0 SE,-87.9211,41.8752,2.1
+volunteer,IL-DP-132,Wheaton 2.0 NNE,-88.0863,41.8798,1.4
+volunteer,IL-DP-141,Glen Ellyn 1.1 WSW,-88.0829,41.8634,1.6
+volunteer,IL-DP-150,Bloomingdale 1.2 ESE,-88.0666,41.9397,1.24
+volunteer,IL-DP-157,West Chicago 3.5 NNE,-88.1988,41.9372,0.78
+volunteer,IL-DP-16,Aurora 3.6 SE,-88.2391,41.7346,0.47
+volunteer,IL-DP-163,Lombard 1.2 E,-87.9912,41.873,2.16
+volunteer,IL-DP-164,West Chicago 3.5 SE,-88.1797,41.8502,0.47
+volunteer,IL-DP-173,Lombard 1.2 N,-88.0123,41.8924,1.64
+volunteer,IL-DP-174,Bolingbrook 2.6 NE,-88.049,41.7307,1.72
+volunteer,IL-DP-176,Winfield 0.6 SSW,-88.1601,41.8639,0.56
+volunteer,IL-DP-177,Winfield 0.8 ENE,-88.1387,41.8749,0.62
+volunteer,IL-DP-178,Villa Park 0.8 ESE,-87.9644,41.8803,1.7
+volunteer,IL-DP-186,Medinah 0.8 S,-88.0583,41.9634,2.6
+volunteer,IL-DP-187,Lombard 0.2 N,-88.0153,41.8779,1.83
+volunteer,IL-DP-32,Lisle 1.3 SE,-88.0674,41.7814,2.39
+volunteer,IL-DP-38,Elmhurst 0.4 SW,-87.9485,41.8935,1.88
+volunteer,IL-DP-40,Lombard 1.0 NNW,-88.0229,41.8884,1.92
+volunteer,IL-DP-78,Naperville 2.4 SE,-88.1162,41.7418,0.3
+volunteer,IL-DP-79,Burr Ridge 1.9 SW,-87.9486,41.7319,4.44
+volunteer,IL-DP-85,Villa Park 1.0 NW,-87.9903,41.8969,2.31
+volunteer,IL-DP-98,Downers Grove 0.9 S,-88.0168,41.784,2.8
+volunteer,IL-KD-24,Oswego 5.0 SSE,-88.2991,41.6293,1.72
+volunteer,IL-KN-115,Aurora 3.5 ESE,-88.2327,41.7432,0.47
+volunteer,IL-KN-133,Geneva 0.9 E,-88.2978,41.8846,0.41
+volunteer,IL-KN-140,Algonquin 1.3 SE,-88.2836,42.1499,0.27
+volunteer,IL-KN-64,St. Charles 0.1 E,-88.299,41.9201,0.55
+volunteer,IL-KN-9,Elgin 1.0 S,-88.2885,42.0256,0.42
+volunteer,IL-WL-131,Homer Glen 0.7 NNE,-87.9327,41.6084,2.54
+volunteer,IL-WL-137,Naperville 2.8 SSW,-88.1711,41.7243,0.14
+volunteer,IL-WL-16,Homer Glen 0.8 ENE,-87.9281,41.6274,2.34
+volunteer,IL-WL-171,Plainfield 1.7 WNW,-88.2337,41.6276,0.8
+volunteer,IL-WL-58,Plainfield 3.0 ESE,-88.149,41.604,1.14
+volunteer,IL-WL-92,Naperville 4.0 SSW,-88.1734,41.7062,0.33
+airport,06C,06C,-88.105,41.9913,1.46
+airport,DPA,DPA,-88.2486,41.9078,0.65
+airport,LOT,LOT,-88.0962,41.6081,2.6
+airport,MDW,MDW,-87.7524,41.786,4.68
+airport,ORD,ORD,-87.9316,41.9602,3.35
+airport,PWK,PWK,-87.9047,42.1208,1.96
