@@ -19,6 +19,7 @@ PLOTS = [
     ("22_pileup_multiples", "Aligned histograms"),
     ("31_two_panel_tradeoff", "Two measures side by side"),
     ("16_bubbles", "Bubble chart"),
+    ("47_income_mountains", "Income mountains"),
     ("04_ranked_bars", "Ranked bars"),
     ("28_ladder_lines", "Ordered lines"),
     ("06_winrate", "Wins and ties"),
@@ -88,7 +89,7 @@ def write_index():
         (
             "Each title links to its Python script. The first chart compares fecGPT estimates "
             "from campaign donations with Voteview scores from floor votes. "
-            f"The other {len(PLOTS) - 1} plots use illustrative data."
+            f"Income mountains uses Gapminder data. The other {len(PLOTS) - 2} plots use illustrative data."
         ),
         "",
         "<table>",
